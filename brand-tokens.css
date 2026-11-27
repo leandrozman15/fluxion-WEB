@@ -1,28 +1,28 @@
 :root {
-  --fluxi-orange: #f59e0b;
-  --fluxi-orange-hover: #d97706;
-  --fluxi-blue: #4f46e5;
-  --fluxi-blue-hover: #4338ca;
-  --fluxi-blue-light: #3b82f6;
-  --fluxi-black: #0f172a;
+  --fluxi-orange: #f7a21b;
+  --fluxi-orange-hover: #e08a0b;
+  --fluxi-blue: #1565c0;
+  --fluxi-blue-hover: #0d4f9c;
+  --fluxi-blue-light: #1e88e5;
+  --fluxi-black: #0e1726;
   --fluxi-white: #ffffff;
   --fluxi-gray-50: #f8fafc;
   --fluxi-border: #e2e8f0;
   --fluxi-muted: #475569;
-  --fluxi-edu: #8b5cf6;
-  --fluxi-edu-soft: #f5f3ff;
-  --fluxi-industrial: #0ea5e9;
-  --fluxi-industrial-soft: #f0f9ff;
-  --fluxi-sport: #10b981;
-  --fluxi-sport-soft: #ecfdf5;
-  --fluxi-labs: #f59e0b;
+  --fluxi-edu: #7b3fd1;
+  --fluxi-edu-soft: #f3edfc;
+  --fluxi-industrial: #1565c0;
+  --fluxi-industrial-soft: #eaf3fc;
+  --fluxi-sport: #2f9e2a;
+  --fluxi-sport-soft: #eef8ea;
+  --fluxi-labs: #f7a21b;
   --fluxi-labs-soft: #fffbeb;
 
   /* Semantic states */
   --success: #10b981;
   --warning: #f59e0b;
   --error: #ef4444;
-  --info: #3b82f6;
+  --info: #1e88e5;
 
   /* Layout and surface */
   --radius-card: 8px;

@@ -24,15 +24,22 @@
     <meta property="og:site_name" content="Fluxion" />
     <meta property="og:locale" content="es_AR" />
     <meta property="og:image" content="https://www.fluxi-on.com/og-fluxion.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Fluxion — Plataforma integral de gestión" />
+    <meta name="twitter:image" content="https://www.fluxi-on.com/og-fluxion.jpg" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Fluxion | Ecosistema Inteligente de Gestión" />
     <meta
       name="twitter:description"
       content="Gestión ágil para educación, industria y deporte en una sola plataforma."
     />
-    <meta name="theme-color" content="#4F46E5" />
+    <meta name="theme-color" content="#0E1726" />
     <link rel="canonical" href="https://www.fluxi-on.com" />
-    <link rel="icon" type="image/png" href="/public/icono.png" />
+    <link rel="icon" type="image/png" sizes="48x48" href="/public/favicon-48.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/public/favicon-192.png" />
+    <link rel="apple-touch-icon" href="/public/apple-touch-icon.png" />
+    <script>document.documentElement.classList.add("js");</script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -48,13 +55,9 @@
       {
         "@context": "https://schema.org",
         "@type": "Organization",
-        "name": "FluxiON",
+        "name": "Fluxion",
         "url": "https://www.fluxi-on.com",
-        "logo": "https://www.fluxi-on.com/public/logo%20fluxion.png",
-        "sameAs": [
-          "https://www.linkedin.com/company/fluxion",
-          "https://www.instagram.com/fluxion"
-        ],
+        "logo": "https://www.fluxi-on.com/public/fluxion-logo.png",
         "contactPoint": [
           {
             "@type": "ContactPoint",
@@ -88,16 +91,16 @@
 
     <header class="site-header" id="top">
       <div class="container nav-shell glass reveal">
-        <a href="#top" class="brand" aria-label="Inicio de FluxiON">
-          <img class="brand-logo" src="public/logo fluxion.png" alt="FluxiON" />
+        <a href="#top" class="brand" aria-label="Inicio de Fluxion">
+          <img class="brand-logo" src="public/fluxion-logo.png" alt="Fluxion — Plataforma integral" width="775" height="162" />
         </a>
 
         <nav aria-label="Navegación principal">
           <ul class="nav-links">
             <li><a href="#plataformas">Plataformas</a></li>
-            <li><a href="#solucoes">Soluciones</a></li>
+            <li><a href="#soluciones">Soluciones</a></li>
             <li><a href="#simulador">Simulador</a></li>
-            <li><a href="#contato">Contacto</a></li>
+            <li><a href="#contacto">Contacto</a></li>
           </ul>
         </nav>
 
@@ -111,8 +114,8 @@
     <main id="main">
       <section class="hero hero-video" aria-labelledby="hero-title">
         <div class="hero-video-backdrop">
-          <video class="hero-video-media" id="hero-video" autoplay muted loop playsinline preload="auto" aria-hidden="true" tabindex="-1">
-            <source src="public/hero.mp4" type="video/mp4" />
+          <video class="hero-video-media" id="hero-video" autoplay muted loop playsinline preload="metadata" poster="public/hero-poster.jpg" aria-hidden="true" tabindex="-1">
+            <source src="public/hero-1280.mp4" type="video/mp4" />
           </video>
           <div class="ambient-particles" id="ambient-particles" aria-hidden="true"></div>
         </div>
@@ -124,7 +127,7 @@
             <p class="hero-sub">Un ambiente sereno, pensado para el bienestar de tu equipo. Simplificá las tareas diarias de tu escuela, empresa o club desde una plataforma inteligente y cómoda en cada pantalla.</p>
             <div class="hero-actions">
               <a class="btn btn-primary" href="#demo">Empezá con una demo <span aria-hidden="true">↗</span></a>
-              <a class="btn btn-secondary" href="#solucoes">Ver soluciones por organización</a>
+              <a class="btn btn-secondary" href="#soluciones">Ver soluciones por organización</a>
             </div>
             <ul class="proof-list" aria-label="Características de Fluxion">
               <li>Sin curvas de aprendizaje complejas</li>
@@ -146,7 +149,7 @@
             <article class="platform-card reveal">
               <span class="platform-label">01 / ESCRITORIO</span>
               <div class="device-illustration device-desktop" data-scroll-expand>
-                <img src="public/escritorio.png" alt="Vista de Fluxion en una pantalla de escritorio" loading="lazy" decoding="async" />
+                <img src="public/escritorio.webp" alt="Vista de Fluxion en una pantalla de escritorio" loading="lazy" decoding="async" />
               </div>
               <h3>Web SaaS de escritorio</h3>
               <p>Para coordinar, planificar y auditar con serenidad. Tablas claras, reportes ejecutivos en PDF o Excel y permisos configurables.</p>
@@ -155,7 +158,7 @@
             <article class="platform-card reveal delay-1">
               <span class="platform-label">02 / MÓVIL</span>
               <div class="device-illustration device-mobile" data-scroll-expand>
-                <img src="public/telefono.png" alt="Vista de Fluxion en un teléfono móvil" loading="lazy" decoding="async" />
+                <img src="public/telefono.webp" alt="Vista de Fluxion en un teléfono móvil" loading="lazy" decoding="async" />
               </div>
               <h3>Apps nativas móviles</h3>
               <p>Para docentes, socios y colaboradores en movimiento. Avisos al momento, credenciales QR y acceso biométrico.</p>
@@ -164,7 +167,7 @@
             <article class="platform-card reveal delay-2">
               <span class="platform-label">03 / TABLET</span>
               <div class="device-illustration device-tablet" data-scroll-expand>
-                <img src="public/tablet.png" alt="Vista de Fluxion en una tablet" loading="lazy" decoding="async" />
+                <img src="public/tablet.webp" alt="Vista de Fluxion en una tablet" loading="lazy" decoding="async" />
               </div>
               <h3>PWA y modo tablet</h3>
               <p>Ideal para recepciones, garitas, laboratorios o líneas de producción. Controles táctiles cómodos y modo sin conexión.</p>
@@ -174,7 +177,7 @@
         </div>
       </section>
 
-      <section id="solucoes" class="section-padding section-soft">
+      <section id="soluciones" class="section-padding section-soft">
         <div class="container">
           <div class="section-head reveal">
             <p class="eyebrow">Ecosistema adaptable</p>
@@ -187,7 +190,7 @@
             <div class="module-grid" id="solutions-carousel" role="region" aria-label="Versiones Fluxion" aria-roledescription="carrusel">
             <article class="module-card card reveal edu-card" role="group" aria-roledescription="diapositiva" aria-label="1 de 4: Fluxion EDU">
               <header class="version-card-head version-edu">
-                <img src="public/fluxion-edu.jpg" alt="Logo Fluxion Edu" width="96" height="96" loading="lazy" decoding="async" />
+                <img src="public/fluxion-edu.webp" alt="Logo Fluxion Edu" width="96" height="96" loading="lazy" decoding="async" />
                 <span class="version-badge">EDU <small>EDUCACIÓN</small></span>
               </header>
               <h3>Tu comunidad educativa, en sintonía.</h3>
@@ -208,7 +211,7 @@
             </article>
             <article class="module-card card reveal delay-1 industrial-card" role="group" aria-roledescription="diapositiva" aria-label="2 de 4: Fluxion Industrial">
               <header class="version-card-head version-industrial">
-                <img src="public/fluxion-ind.jpg" alt="Logo Fluxion Industrial" width="96" height="96" loading="lazy" decoding="async" />
+                <img src="public/fluxion-ind.webp" alt="Logo Fluxion Industrial" width="96" height="96" loading="lazy" decoding="async" />
                 <span class="version-badge">INDUSTRIAL <small>PRODUCCIÓN Y ERP</small></span>
               </header>
               <h3>Operaciones bajo control.</h3>
@@ -229,7 +232,7 @@
             </article>
             <article class="module-card card reveal delay-2 logistic-card" role="group" aria-roledescription="diapositiva" aria-label="3 de 4: Fluxion Logistic">
               <header class="version-card-head version-logistic">
-                <img src="public/fluxion-logistic.jpg" alt="Logo Fluxion Logistic" width="96" height="96" loading="lazy" decoding="async" />
+                <img src="public/fluxion-logistic.webp" alt="Logo Fluxion Logistic" width="96" height="96" loading="lazy" decoding="async" />
                 <span class="version-badge">LOGISTIC <small>LOGÍSTICA</small></span>
               </header>
               <h3>Logística conectada.</h3>
@@ -251,7 +254,7 @@
             </article>
             <article class="module-card card reveal sport-card" role="group" aria-roledescription="diapositiva" aria-label="4 de 4: Fluxion Sport">
               <header class="version-card-head version-sport">
-                <img src="public/fluxion-sport.jpg" alt="Logo Fluxion Sport" width="96" height="96" loading="lazy" decoding="async" />
+                <img src="public/fluxion-sport.webp" alt="Logo Fluxion Sport" width="96" height="96" loading="lazy" decoding="async" />
                 <span class="version-badge">SPORT <small>CLUBES Y DEPORTE</small></span>
               </header>
               <h3>Tu club conectado, de la tribuna a la cancha.</h3>
@@ -312,7 +315,7 @@
           <dialog class="feature-dialog" id="logistic-dialog" aria-labelledby="logistic-dialog-title">
             <div class="feature-dialog-content">
               <header class="feature-dialog-header">
-                <div><p class="eyebrow">FLUXION LOGISTIC · LOGÍSTICAAR V3.0</p><h2 id="logistic-dialog-title">Cada viaje, bajo control.</h2><p>Un centro operativo para gerencia, depósito, despacho y choferes.</p></div>
+                <div><p class="eyebrow">FLUXION LOGISTIC · LOGÍSTICA</p><h2 id="logistic-dialog-title">Cada viaje, bajo control.</h2><p>Un centro operativo para gerencia, depósito, despacho y choferes.</p></div>
                 <button class="feature-dialog-close" type="button" data-close-feature aria-label="Cerrar detalle de Fluxion Logistic">×</button>
               </header>
               <div class="feature-module-grid">
@@ -459,10 +462,10 @@
             <fieldset class="sim-step">
               <legend><span>1</span> Elegí el ERP que te interesa</legend>
               <div class="segment-control">
-                <label title="Fluxion EDU"><input type="radio" name="organization" value="educativa" aria-label="Fluxion EDU" checked /><span><img src="public/fluxion-edu.jpg" alt="" loading="lazy" decoding="async" /></span></label>
-                <label title="Fluxion Industrial"><input type="radio" name="organization" value="industrial" aria-label="Fluxion Industrial" /><span><img src="public/fluxion-ind.jpg" alt="" loading="lazy" decoding="async" /></span></label>
-                <label title="Fluxion Logistic"><input type="radio" name="organization" value="logistic" aria-label="Fluxion Logistic" /><span><img src="public/fluxion-logistic.jpg" alt="" loading="lazy" decoding="async" /></span></label>
-                <label title="Fluxion Sport"><input type="radio" name="organization" value="sport" aria-label="Fluxion Sport" /><span><img src="public/fluxion-sport.jpg" alt="" loading="lazy" decoding="async" /></span></label>
+                <label title="Fluxion EDU"><input type="radio" name="organization" value="educativa" aria-label="Fluxion EDU" checked /><span><img src="public/fluxion-edu.webp" alt="" loading="lazy" decoding="async" /></span></label>
+                <label title="Fluxion Industrial"><input type="radio" name="organization" value="industrial" aria-label="Fluxion Industrial" /><span><img src="public/fluxion-ind.webp" alt="" loading="lazy" decoding="async" /></span></label>
+                <label title="Fluxion Logistic"><input type="radio" name="organization" value="logistic" aria-label="Fluxion Logistic" /><span><img src="public/fluxion-logistic.webp" alt="" loading="lazy" decoding="async" /></span></label>
+                <label title="Fluxion Sport"><input type="radio" name="organization" value="sport" aria-label="Fluxion Sport" /><span><img src="public/fluxion-sport.webp" alt="" loading="lazy" decoding="async" /></span></label>
               </div>
             </fieldset>
             <fieldset class="sim-step">
@@ -538,7 +541,7 @@
         </div>
       </section>
 
-      <section id="contato" class="section-padding section-soft" aria-labelledby="contato-title">
+      <section id="contacto" class="section-padding section-soft" aria-labelledby="contato-title">
         <div class="container contact-layout">
           <div class="section-head reveal">
             <p class="eyebrow">Atención cercana</p>
@@ -620,7 +623,7 @@
     <footer class="site-footer">
       <div class="container footer-grid">
         <div>
-          <h2>FluxiON</h2>
+          <h2 class="footer-logo"><img src="public/fluxion-logo-blanco.png" alt="Fluxion" width="775" height="162" loading="lazy" /></h2>
           <p>Gestión inteligente, ágil y accesible para educación, operaciones y deportes.</p>
         </div>
 
@@ -636,17 +639,17 @@
         <div>
           <h3>Versiones</h3>
           <ul>
-            <li><a href="#solucoes">Fluxion EDU</a></li>
-            <li><a href="#solucoes">Fluxion Industrial</a></li>
-            <li><a href="#solucoes">Fluxion Logistic</a></li>
-            <li><a href="#solucoes">Fluxion Sport</a></li>
+            <li><a href="#soluciones">Fluxion EDU</a></li>
+            <li><a href="#soluciones">Fluxion Industrial</a></li>
+            <li><a href="#soluciones">Fluxion Logistic</a></li>
+            <li><a href="#soluciones">Fluxion Sport</a></li>
           </ul>
         </div>
 
         <div>
           <h3>Navegación</h3>
           <ul>
-            <li><a href="#solucoes">Soluciones</a></li>
+            <li><a href="#soluciones">Soluciones</a></li>
             <li><a href="#plataformas">Plataformas</a></li>
             <li><a href="#simulador">Simulador</a></li>
             <li><a href="#demo">Solicitar demo</a></li>
@@ -654,7 +657,7 @@
         </div>
       </div>
       <div class="container footer-bottom">
-        <p>© 2024 Fluxion Ecosystem. Diseñado para simplificarle la vida a tu equipo.</p>
+        <p>© 2026 Fluxion. Diseñado para simplificarle la vida a tu equipo.</p>
       </div>
     </footer>
 
