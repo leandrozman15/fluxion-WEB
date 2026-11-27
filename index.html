@@ -112,29 +112,37 @@
     </header>
 
     <main id="main">
-      <section class="hero hero-video" aria-labelledby="hero-title">
-        <div class="hero-video-backdrop">
-          <video class="hero-video-media" id="hero-video" autoplay muted loop playsinline preload="metadata" poster="public/hero-poster.jpg" aria-hidden="true" tabindex="-1">
-            <source src="public/hero-1280.mp4" type="video/mp4" />
-          </video>
-          <div class="ambient-particles" id="ambient-particles" aria-hidden="true"></div>
-        </div>
-        <div class="hero-video-shade" aria-hidden="true"></div>
-        <div class="container hero-video-content">
-          <div class="hero-copy reveal in-view">
-            <p class="eyebrow">Fluxion · Ecosistema 2.0</p>
-            <h1 id="hero-title">Gestión clara.<br /><span>Multiplataforma.</span></h1>
-            <p class="hero-sub">Un ambiente sereno, pensado para el bienestar de tu equipo. Simplificá las tareas diarias de tu escuela, empresa o club desde una plataforma inteligente y cómoda en cada pantalla.</p>
-            <div class="hero-actions">
-              <a class="btn btn-primary" href="#demo">Empezá con una demo <span aria-hidden="true">↗</span></a>
-              <a class="btn btn-secondary" href="#soluciones">Ver soluciones por organización</a>
+      <section class="hx" aria-labelledby="hero-title">
+        <div class="container hx-grid">
+          <div class="hx-copy">
+            <p class="hx-eyebrow"><span class="hx-dot" aria-hidden="true"></span>Software de gestión desarrollado en Argentina</p>
+            <h1 id="hero-title">Toda tu organización, <span>en un solo sistema.</span></h1>
+            <p class="hx-sub">Fluxion reúne administración, operación y comunicación para empresas, escuelas, clubes y operadores logísticos. En la computadora, el celular y la tablet, integrado con los sistemas que ya usás y con soporte directo del equipo que lo desarrolla.</p>
+            <div class="hx-actions">
+              <a class="btn btn-primary hx-btn" href="#demo">Solicitar demo gratuita</a>
+              <a class="hx-link" href="#soluciones">Ver soluciones <span aria-hidden="true">→</span></a>
             </div>
-            <ul class="proof-list" aria-label="Características de Fluxion">
-              <li>Sin curvas de aprendizaje complejas</li>
-              <li>Sincronización al instante</li>
-              <li>Soporte humano y cordial</li>
+            <ul class="hx-products" aria-label="Productos Fluxion">
+              <li><a href="#soluciones"><i style="background:#f7a21b"></i>Industrial</a></li>
+              <li><a href="#soluciones"><i style="background:#7b3fd1"></i>Edu</a></li>
+              <li><a href="#soluciones"><i style="background:#58c234"></i>Sport</a></li>
+              <li><a href="#soluciones"><i style="background:#1e88e5"></i>Logistic</a></li>
             </ul>
           </div>
+          <figure class="hx-visual">
+            <div class="hx-frame">
+              <img src="public/escritorio-hero.webp" alt="Panel de Fluxion Edu en una notebook, con alumnos, asistencias y próximas actividades" width="1400" height="933" fetchpriority="high" />
+            </div>
+            <figcaption>Panel de secretaría de Fluxion Edu</figcaption>
+          </figure>
+        </div>
+        <div class="container">
+          <ul class="hx-trust" aria-label="Características principales">
+            <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg><div><strong>Facturación electrónica ARCA</strong><span>Integrada en Fluxion Industrial</span></div></li>
+            <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 7H6a4 4 0 0 0 0 8h3M15 7h3a4 4 0 0 1 0 8h-3M8 11h8"/></svg><div><strong>Integración con otros sistemas</strong><span>Contables, ERP, Mercado Libre y más</span></div></li>
+            <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8.8a15 15 0 0 1 20 0M5.5 12.3a10 10 0 0 1 13 0M9 15.8a5 5 0 0 1 6 0"/><circle cx="12" cy="19.5" r="1"/></svg><div><strong>Modo sin conexión</strong><span>En tablet; sincroniza al volver</span></div></li>
+            <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="2.5" y="14" width="4" height="6" rx="1.5"/><rect x="17.5" y="14" width="4" height="6" rx="1.5"/></svg><div><strong>Soporte humano</strong><span>Lunes a viernes, 8 a 18 h</span></div></li>
+          </ul>
         </div>
       </section>
 
@@ -142,36 +150,37 @@
         <div class="container">
           <div class="section-head reveal">
             <p class="eyebrow">Presencia en todo lugar</p>
-            <h2>Cada rol, con su herramienta perfecta.</h2>
-            <p>No forzamos interfaces incómodas: cada persona trabaja con el dispositivo que mejor acompaña su tarea.</p>
+            <h2>Cada rol, con su herramienta.</h2>
+            <p>La dirección trabaja en la computadora, el equipo en planta o en la cancha usa la tablet, y los usuarios reciben todo en el celular.</p>
           </div>
-          <div class="platform-grid">
-            <article class="platform-card reveal">
-              <span class="platform-label">01 / ESCRITORIO</span>
-              <div class="device-illustration device-desktop" data-scroll-expand>
-                <img src="public/escritorio.webp" alt="Vista de Fluxion en una pantalla de escritorio" loading="lazy" decoding="async" />
+          <div class="px-bento">
+            <article class="px-card px-desktop reveal">
+              <div class="px-media"><img src="public/escritorio.webp" alt="Fluxion en una notebook" width="960" height="640" loading="lazy" decoding="async" /></div>
+              <div class="px-body">
+                <span class="px-label">01 · Escritorio</span>
+                <h3>Web SaaS de escritorio</h3>
+                <p>Para coordinar, planificar y auditar. Tablas claras, reportes en PDF o Excel y permisos configurables por rol.</p>
               </div>
-              <h3>Web SaaS de escritorio</h3>
-              <p>Para coordinar, planificar y auditar con serenidad. Tablas claras, reportes ejecutivos en PDF o Excel y permisos configurables.</p>
-              <ul><li>Paneles de lectura descansada</li><li>Gestión de miembros y cursos</li><li>Compatible con navegadores modernos</li></ul>
             </article>
-            <article class="platform-card reveal delay-1">
-              <span class="platform-label">02 / MÓVIL</span>
-              <div class="device-illustration device-mobile" data-scroll-expand>
-                <img src="public/telefono.webp" alt="Vista de Fluxion en un teléfono móvil" loading="lazy" decoding="async" />
+            <article class="px-card px-tablet reveal delay-1">
+              <div class="px-media"><img src="public/tablet.webp" alt="Fluxion en una tablet dentro de un depósito" width="1100" height="733" loading="lazy" decoding="async" /></div>
+              <div class="px-body">
+                <span class="px-label">02 · Tablet</span>
+                <h3>PWA y modo tablet</h3>
+                <p>Para recepciones, depósitos y líneas de producción. Botones grandes y modo sin conexión.</p>
               </div>
-              <h3>Apps nativas móviles</h3>
-              <p>Para docentes, socios y colaboradores en movimiento. Avisos al momento, credenciales QR y acceso biométrico.</p>
-              <ul><li>Notificaciones claras y oportunas</li><li>Escaneo instantáneo de códigos</li><li>App Store y Google Play</li></ul>
             </article>
-            <article class="platform-card reveal delay-2">
-              <span class="platform-label">03 / TABLET</span>
-              <div class="device-illustration device-tablet" data-scroll-expand>
-                <img src="public/tablet.webp" alt="Vista de Fluxion en una tablet" loading="lazy" decoding="async" />
+            <article class="px-card px-mobile reveal">
+              <div class="px-body">
+                <span class="px-label">03 · Celular</span>
+                <h3>Apps móviles</h3>
+                <p>Para docentes, socios, choferes y colaboradores en movimiento.</p>
               </div>
-              <h3>PWA y modo tablet</h3>
-              <p>Ideal para recepciones, garitas, laboratorios o líneas de producción. Controles táctiles cómodos y modo sin conexión.</p>
-              <ul><li>Funciona sin depender del Wi-Fi</li><li>Botones grandes y fáciles de tocar</li><li>Sincroniza al reconectarse</li></ul>
+              <ul class="px-feats">
+                <li><strong>Avisos al momento</strong><span>Notificaciones claras y oportunas</span></li>
+                <li><strong>Credenciales QR</strong><span>Carnet digital y control de acceso</span></li>
+                <li><strong>iOS y Android</strong><span>App Store y Google Play</span></li>
+              </ul>
             </article>
           </div>
         </div>
@@ -392,61 +401,24 @@
         </div>
       </section>
 
-      <section id="setores" class="section-padding section-soft" aria-labelledby="privacy-title">
+      <section id="seguridad" class="section-padding section-soft" aria-labelledby="privacy-title">
         <div class="container">
-          <div class="section-head privacy-head reveal">
-            <p class="eyebrow">Privacidad, Seguridad y Requisitos Normativos</p>
-            <h2 id="privacy-title">Privacidad y seguridad jurídica, con alcances claros para cada servicio.</h2>
-            <p>Diseñamos soluciones para ayudar a proteger información y acompañar los requisitos de cada organización. Las medidas aplicables, responsabilidades y condiciones se definen según el servicio contratado y se documentan antes de su implementación.</p>
+          <div class="section-head reveal">
+            <p class="eyebrow">Seguridad y cumplimiento</p>
+            <h2 id="privacy-title">Reglas claras, por escrito.</h2>
+            <p>Cada implementación arranca con un acuerdo sobre datos, accesos y responsabilidades, adaptado a la normativa que aplica a tu organización.</p>
           </div>
-
-          <div class="compliance-grid">
-            <article class="compliance-card reveal">
-              <span class="compliance-number">01</span>
-              <h3>Datos personales y normativa</h3>
-              <ul>
-                <li>La aplicación de la Ley 25.326 (Argentina) y la LGPD (Brasil) depende de los roles, flujos de datos y jurisdicciones involucradas; el alcance debe evaluarse para cada organización.</li>
-                <li>Los datos sensibles y de menores —como legajos médicos o registros de alumnos y deportistas— requieren medidas y autorizaciones acordes a la normativa aplicable.</li>
-                <li>Los procedimientos para solicitudes de acceso, rectificación, actualización, supresión u oposición se acuerdan según las responsabilidades de cada parte y la normativa aplicable.</li>
-              </ul>
-            </article>
-            <article class="compliance-card reveal delay-1">
-              <span class="compliance-number">02</span>
-              <h3>Seguridad técnica y acceso</h3>
-              <ul>
-                <li>La arquitectura, el aislamiento entre organizaciones y la ubicación de los datos se especifican para cada despliegue.</li>
-                <li>Los mecanismos de cifrado, autenticación y permisos por rol se confirman según los productos y servicios contratados.</li>
-                <li>Los requisitos de seguridad se revisan en función de los datos tratados y del contexto operativo de la organización.</li>
-              </ul>
-            </article>
-            <article class="compliance-card reveal">
-              <span class="compliance-number">03</span>
-              <h3>Integridad fiscal y auditoría</h3>
-              <ul>
-                <li>Las integraciones con ARCA/AFIP en Argentina o SEFAZ en Brasil están sujetas a disponibilidad, validación técnica, credenciales y configuración.</li>
-                <li>El alcance de los registros de actividad y auditoría se detalla para cada solución; no reemplaza las obligaciones de auditoría de la organización.</li>
-                <li>La titularidad, exportación, formatos y plazos de portabilidad de los datos se establecen en las condiciones del servicio.</li>
-              </ul>
-            </article>
-            <article class="compliance-card reveal delay-1">
-              <span class="compliance-number">04</span>
-              <h3>Continuidad operativa</h3>
-              <ul>
-                <li>Las políticas de respaldo, conservación y recuperación se informan según la infraestructura y el servicio contratado.</li>
-                <li>Los objetivos de disponibilidad, monitoreo, soporte y tiempos de respuesta —si corresponden— quedan definidos en el acuerdo de servicio.</li>
-                <li>Antes de implementar, acordamos los requisitos de continuidad relevantes para cada operación.</li>
-              </ul>
-            </article>
+          <div class="sx-grid">
+            <article class="sx-card reveal"><h3>Datos personales</h3><p>Alcance de la Ley 25.326 (Argentina) y la LGPD (Brasil) evaluado para cada caso, con cuidado especial en datos de menores y de salud.</p></article>
+            <article class="sx-card reveal delay-1"><h3>Accesos por rol</h3><p>Permisos por rol y aislamiento entre organizaciones, especificados en cada despliegue.</p></article>
+            <article class="sx-card reveal"><h3>Integridad fiscal</h3><p>Facturación ARCA (y SEFAZ en Brasil) según las credenciales y la configuración de cada cliente.</p></article>
+            <article class="sx-card reveal delay-1"><h3>Continuidad</h3><p>Respaldo, recuperación y soporte definidos en el acuerdo de servicio antes de implementar.</p></article>
           </div>
-
-          <div class="privacy-legal reveal">
-            <p><strong>La seguridad jurídica de tu institución no es negociable.</strong> Consultá la documentación aplicable a tu servicio.</p>
-            <div class="privacy-legal-links">
-              <a href="mailto:comercial@fluxi-on.com?subject=Solicitud%20de%20pol%C3%ADticas%20de%20privacidad">Solicitar políticas de privacidad</a>
-              <a href="mailto:comercial@fluxi-on.com?subject=Consulta%20sobre%20t%C3%A9rminos%20de%20servicio">Consultar términos de servicio</a>
-              <a href="mailto:comercial@fluxi-on.com?subject=Solicitud%20de%20DPA">Solicitar DPA</a>
-            </div>
-          </div>
+          <p class="sx-links reveal">Documentación disponible a pedido:
+            <a href="mailto:comercial@fluxi-on.com?subject=Solicitud%20de%20pol%C3%ADticas%20de%20privacidad">Políticas de privacidad</a> ·
+            <a href="mailto:comercial@fluxi-on.com?subject=Consulta%20sobre%20t%C3%A9rminos%20de%20servicio">Términos de servicio</a> ·
+            <a href="mailto:comercial@fluxi-on.com?subject=Solicitud%20de%20DPA">Acuerdo de tratamiento de datos (DPA)</a>
+          </p>
         </div>
       </section>
 
